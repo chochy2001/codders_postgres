@@ -30,10 +30,10 @@ class CardContainer extends StatelessWidget {
     return BoxDecoration(
       color: Colors.white,
       borderRadius: BorderRadius.circular(25),
-      boxShadow: <BoxShadow>[
+      boxShadow: const <BoxShadow>[
         BoxShadow(
-          color: Colors.black.withOpacity(0.20),
-          offset: const Offset(0, 15),
+          color: Color(0x33000000),
+          offset: Offset(0, 15),
           blurRadius: 15,
         ),
       ],
