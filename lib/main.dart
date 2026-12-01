@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData.light().copyWith(
         iconTheme: const IconThemeData(
           color: Colors.black,
-          opacity: 100,
+          opacity: 1,
           size: 10,
         ),
         hoverColor: Colors.grey[900],
@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: Colors.grey[200],
         appBarTheme: const AppBarTheme(
           elevation: 10,
-          color: Colors.black12,
+          backgroundColor: Colors.black12,
         ),
         colorScheme: ColorScheme.fromSwatch().copyWith(secondary: Colors.black),
         focusColor: Colors.grey,

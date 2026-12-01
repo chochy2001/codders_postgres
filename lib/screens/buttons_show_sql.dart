@@ -77,11 +77,10 @@ class _ButtonsShowSqlState extends State<ButtonsShowSql> {
                   ),
                 ),
                 Center(
-                  child: ButtonBar(
-                    buttonHeight: 50,
-                    //buttonTextTheme: ButtonTextTheme.accent,
-                    mainAxisSize: MainAxisSize.min,
+                  child: OverflowBar(
                     alignment: MainAxisAlignment.center,
+                    overflowAlignment: OverflowBarAlignment.center,
+                    spacing: 16,
                     children: [
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
@@ -537,20 +536,20 @@ class _ButtonsShowSqlState extends State<ButtonsShowSql> {
   }
 
   ButtonStyle kestiloBotones() {
-    return ButtonStyle(
-      elevation: MaterialStateProperty.all<double>(10),
-      foregroundColor: MaterialStateProperty.all<Color>(Colors.white),
-      backgroundColor: MaterialStateProperty.all<Color>(
+    return const ButtonStyle(
+      elevation: WidgetStatePropertyAll<double>(10),
+      foregroundColor: WidgetStatePropertyAll<Color>(Colors.white),
+      backgroundColor: WidgetStatePropertyAll<Color>(
         Colors.black38,
       ),
     );
   }
 
   ButtonStyle kestiloBotonCool() {
-    return ButtonStyle(
-      elevation: MaterialStateProperty.all<double>(10),
-      foregroundColor: MaterialStateProperty.all<Color>(Colors.black38),
-      backgroundColor: MaterialStateProperty.all<Color>(
+    return const ButtonStyle(
+      elevation: WidgetStatePropertyAll<double>(10),
+      foregroundColor: WidgetStatePropertyAll<Color>(Colors.black38),
+      backgroundColor: WidgetStatePropertyAll<Color>(
         Colors.white,
       ),
     );
