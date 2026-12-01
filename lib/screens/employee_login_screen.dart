@@ -17,9 +17,9 @@ class EmployeeLogin extends StatelessWidget {
       child: Scaffold(
         body: CardContainer(
           child: ListView(
-            children: [
+            children: const [
               Column(
-                children: const [
+                children: [
                   SizedBox(
                     height: 20,
                   ),
@@ -30,10 +30,10 @@ class EmployeeLogin extends StatelessWidget {
                   ),
                 ],
               ),
-              const SizedBox(
+              SizedBox(
                 height: 20,
               ),
-              const Center(
+              Center(
                 child: Text(
                   'Ingresa los datos del empleado',
                   style: TextStyle(
@@ -42,10 +42,10 @@ class EmployeeLogin extends StatelessWidget {
                   ),
                 ),
               ),
-              const SizedBox(
+              SizedBox(
                 height: 20,
               ),
-              const LoginForm(),
+              LoginForm(),
             ],
           ),
         ),

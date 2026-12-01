@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
         scaffoldBackgroundColor: Colors.grey[200],
         appBarTheme: const AppBarTheme(
           elevation: 10,
-          color: Colors.black12,
+          backgroundColor: Colors.black12,
         ),
         colorScheme: ColorScheme.fromSwatch().copyWith(secondary: Colors.black),
         focusColor: Colors.grey,

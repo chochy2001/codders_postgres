@@ -77,11 +77,13 @@ class _ButtonsShowSqlState extends State<ButtonsShowSql> {
                   ),
                 ),
                 Center(
-                  child: ButtonBar(
-                    buttonHeight: 50,
-                    //buttonTextTheme: ButtonTextTheme.accent,
-                    mainAxisSize: MainAxisSize.min,
+                  child: OverflowBar(
+                    // ButtonBar era un Row centrado que apila sus hijos al
+                    // desbordar; OverflowBar reproduce ese comportamiento.
+                    // buttonHeight: 50 no tenía efecto (los MaterialButton
+                    // fijan height: 40 y los TextButton no leen ButtonTheme).
                     alignment: MainAxisAlignment.center,
+                    overflowAlignment: OverflowBarAlignment.center,
                     children: [
                       Row(
                         mainAxisAlignment: MainAxisAlignment.center,
@@ -538,9 +540,9 @@ class _ButtonsShowSqlState extends State<ButtonsShowSql> {
 
   ButtonStyle kestiloBotones() {
     return ButtonStyle(
-      elevation: MaterialStateProperty.all<double>(10),
-      foregroundColor: MaterialStateProperty.all<Color>(Colors.white),
-      backgroundColor: MaterialStateProperty.all<Color>(
+      elevation: WidgetStateProperty.all<double>(10),
+      foregroundColor: WidgetStateProperty.all<Color>(Colors.white),
+      backgroundColor: WidgetStateProperty.all<Color>(
         Colors.black38,
       ),
     );
@@ -548,9 +550,9 @@ class _ButtonsShowSqlState extends State<ButtonsShowSql> {
 
   ButtonStyle kestiloBotonCool() {
     return ButtonStyle(
-      elevation: MaterialStateProperty.all<double>(10),
-      foregroundColor: MaterialStateProperty.all<Color>(Colors.black38),
-      backgroundColor: MaterialStateProperty.all<Color>(
+      elevation: WidgetStateProperty.all<double>(10),
+      foregroundColor: WidgetStateProperty.all<Color>(Colors.black38),
+      backgroundColor: WidgetStateProperty.all<Color>(
         Colors.white,
       ),
     );
