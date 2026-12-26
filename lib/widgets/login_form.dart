@@ -2,7 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 
 import '../ui/input_decorations.dart';
-import 'package:postgres/postgres.dart';
+import 'package:codders_postgres/database_config.dart';
 
 class LoginForm extends StatefulWidget {
   const LoginForm({super.key});
@@ -52,18 +52,7 @@ class _LoginFormState extends State<LoginForm> {
 
   @override
   Widget build(BuildContext context) {
-    final newConnection = PostgreSQLConnection(
-      "ec2-3-230-122-20.compute-1.amazonaws.com",
-      5432,
-      "d47n7tat72jgb5",
-      username: "mdthlconjlitvq",
-      password:
-          "21aafc74c29a1d117e928bbcceabe5eb4ce242b0823e6bd139ddad54622046df",
-      timeoutInSeconds: 300,
-      queryTimeoutInSeconds: 300,
-      allowClearTextPassword: false,
-      useSSL: true,
-    );
+    final newConnection = DatabaseConfig.environment.createConnection();
     newConnection.open();
 
     return Form(
