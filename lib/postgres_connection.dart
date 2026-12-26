@@ -1,19 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:postgres/postgres.dart';
+import 'package:codders_postgres/database_config.dart';
 
-var connection = PostgreSQLConnection(
-  "ec2-3-230-122-20.compute-1.amazonaws.com",
-  5432,
-  "d47n7tat72jgb5",
-  username: "mdthlconjlitvq",
-  password: "21aafc74c29a1d117e928bbcceabe5eb4ce242b0823e6bd139ddad54622046df",
-  timeoutInSeconds: 300,
-  queryTimeoutInSeconds: 300,
-  allowClearTextPassword: false,
-  useSSL: true,
-);
+var connection = DatabaseConfig.environment.createConnection();
 List<List<dynamic>> resultsArticulos = [];
 List<List<dynamic>> resultsCategorias = [];
 List<List<dynamic>> resultsClientes = [];
